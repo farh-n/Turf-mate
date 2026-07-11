@@ -1,19 +1,14 @@
-
-import Navbar from './components/Navbar/Navbar'
-import Hero from './components/Hero/Hero'
+import AppRouter from './router/AppRouter';
 import './App.css'
+
 
 function App() {
 
   return (
     <div className='bg-zinc-950 text-white'>
-
-      <Navbar />
-
-      <Hero />
-
+      <AppRouter />
     </div>
   );
 }
 
-export default App
+export default App;
