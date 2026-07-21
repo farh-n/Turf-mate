@@ -4,8 +4,8 @@ import { Menu, Search, X } from "lucide-react";
 import { NavLink } from "react-router-dom";
 
 const navLinks = [
-  { name: 'Home', href: '#' },
-  { name: 'Explore', href: '#' },
+  { name: 'Home', href: '/' },
+  { name: 'Explore', href: '/explore' },
   { name: 'Sports', href: '#' },
   { name: 'Contact', href: '#' },
 ];
