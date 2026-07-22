@@ -6,11 +6,12 @@ interface AboutSectionProps{
 
 const AboutSection = ({turf}:AboutSectionProps)=>{
   return(
-    <section>
-      About
-      <div>
+    <section className=" max-w-2xl mb-4">
+      <h2 className="text-2xl font-bold">About</h2>
+      <div className="mt-4">
         {turf.description}
       </div>
+      <hr className=" my-5 border border-white/5 "/>
     </section>
   )
 }
