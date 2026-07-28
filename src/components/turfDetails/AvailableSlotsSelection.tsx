@@ -18,8 +18,8 @@ const AvailableSlotsSelection=({
   return(
     <section>
       <div>
-        <h2>Available Slots</h2>
-        <p>Choose a time slot for your booking</p>
+        <h2 className="text-2xl font-bold ">Available Slots</h2>
+        <p>Choose your preferred Booking time</p>
         <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 border border-white/10 rounded-xl p-5 mb-8 ">
           {slots.map((slot)=>(
             <button 
